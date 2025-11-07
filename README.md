@@ -9,7 +9,7 @@ I'm a self-taught developer passionate about creating apps that make a real diff
 
 🚀 **Projects I'm Proud Of**  
 - **[Let’s Pause](https://apps.apple.com/ca/app/lets-pause/id6749870858):** A wellness app that helps users manage impulsive social media habits through mood tracking and mindful planning.  
-- **JC Elite Equine Website (https://jceliteequine.com/):** A professional equestrian sales website showcasing high-end show jumping horses.  
+- **[JC Elite Equine](https://www.jceliteequine.com):** A professional equestrian sales website showcasing high-end show jumping horses.  
 - **Personal Portfolio:** A custom website highlighting my projects, technical growth, and creative process as a developer.  
 
 🌱 **Things I Value**  
