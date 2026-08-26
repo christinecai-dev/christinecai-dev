@@ -11,7 +11,7 @@ I'm a **full-stack developer** passionate about building practical, user-centere
 
 ## 🚀 Projects I'm Proud Of
 
-- **EquiSchedule** — A full-stack equestrian management application for managing horse care, expenses, lessons, schedules, and show preparation.
+- **EquiSchedule** — A full-stack equestrian management application for managing horse care, expenses, lessons, schedules, and show preparation. [**Frontend**](https://github.com/christinecai-dev/capstone-frontend) | [**Backend**](https://github.com/christinecai-dev/capstone-backend)
 - [**Let's Pause**](https://apps.apple.com/ca/app/lets-pause/id6749870858) — A mobile wellness application I developed and published to the **Apple App Store**, taking the product through development, testing, deployment, and maintenance.
 - [**JC Elite Equine**](https://www.jceliteequine.com/) — A responsive equestrian sales website showcasing high-end show jumping horses.
 
